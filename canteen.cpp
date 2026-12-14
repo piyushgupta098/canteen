@@ -1,6 +1,4 @@
-Code ready hai, maine khud compile karke test bhi kar liya (output: 2 samosa + 1 vada pav + 3 tea + 1 sandwich = Rs 120). Ye VS Code mein nayi file `canteen.cpp` bana ke paste kar:
 
-```cpp
 #include <iostream>
 #include <string>
 using namespace std;
